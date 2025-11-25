@@ -48,5 +48,10 @@ namespace Atividade_Aurivam_03_11_2025
         {
 
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
