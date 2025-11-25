@@ -131,6 +131,7 @@
             this.Controls.Add(this.btn_voltar);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FrmCliente";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmCliente";
             this.pgb_dados_cliente.ResumeLayout(false);
             this.pgb_dados_cliente.PerformLayout();

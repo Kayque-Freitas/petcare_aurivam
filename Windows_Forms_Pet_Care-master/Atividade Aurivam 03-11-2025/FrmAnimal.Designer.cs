@@ -190,6 +190,7 @@
             this.Controls.Add(this.lbl_dadosAnimal);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FrmAnimal";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Animal";
             this.Load += new System.EventHandler(this.FrmAnimal_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
